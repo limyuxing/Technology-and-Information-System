@@ -51,7 +51,7 @@ During this session, we worked collaboratively with our teammates to explore the
 
 We gained practical exposure to identifying hardware components, understanding their connections, and observing how different parts work together to form a functional computer system.
 
-![Hands-on Experience](Image/hands-on.jpg)
+![Hands-on Experience](Image/hands-on.jpeg)
 
 ---
 
@@ -69,7 +69,7 @@ Through this practical session, I gained:
 
 ## 💡 Personal Reflection
 
-![GROUP](Image/group.jpg)
+![GROUP](Image/group.jpeg)
 
 This PC Assembly session was a valuable learning experience because it allowed me to explore computer hardware beyond theoretical explanations.
 
