@@ -75,6 +75,3 @@ Participating in the PC Assembly practical session was a valuable learning exper
 Besides improving my technical knowledge, this activity also taught me the importance of teamwork and communication. Working with my teammates allowed us to share ideas, support one another and complete the tasks together. Overall, the experience strengthened my understanding of computer hardware and provided useful practical knowledge for my future studies.
 
 ---
-
-**Course:** Technology and Information System (SECP1513)  
-**Institution:** Universiti Teknologi Malaysia (UTM)
