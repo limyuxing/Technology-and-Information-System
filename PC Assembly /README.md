@@ -21,7 +21,7 @@ This activity provided us with practical experience in understanding computer ha
 
 ##  🔧 PC Components & Their Functions
 
-![PC COMPONENTS](Images/components.jpg)
+![components](Images/components.jpg)
 
 ### 1. CPU Cooling Fan
 
