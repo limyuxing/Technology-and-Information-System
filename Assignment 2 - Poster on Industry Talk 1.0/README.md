@@ -45,7 +45,7 @@ This project presents our group poster assignment for the Technology and Informa
 
 The following poster was provided for the Industry Talk 1 event. It introduces the webinar topic, distinguished speaker, and event information.
 
-![Official Industry Talk Poster](Images/industry-talk-1.jpg)
+![Official Industry Talk Poster](Images/industry-talk-1.jpeg)
 
 ### 3.2 Distinguished Speaker
 
@@ -78,7 +78,7 @@ Our group's reflections on how the jobs in ICT is essential to play a meaningful
 
 The following is our completed A4 poster, which presents our understanding of the industry talk through a structured layout, concise explanations, and visual elements.
 
-📄 *[View Our Group Assignment Poster (PDF)](Poster/TIS-Asg1-poster.pdf)*
+📄 *[View Our Group Assignment Poster (PDF)](Poster/poster.pdf)*
 
 ## 6. Key Learning Outcomes
 
