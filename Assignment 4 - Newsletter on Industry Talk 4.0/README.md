@@ -76,7 +76,7 @@ We considered the importance of continuous learning, adaptability, technical com
 
 ## 5. Our Group Newsletter
 
-The completed two-page newsletter combines informative content and creative visual elements to communicate the key insights and reflections from Industry Talk 4.0.
+The completed two-page newsletter combines informative content and creative visual elements to communicate the key insights and reflections from Industry Talk 4.0.We submited the newsletter on 19 December 2026.
 
 📄 **[View Our Group Newsletter (PDF)](Newsletter/newsletter.pdf)**
 
