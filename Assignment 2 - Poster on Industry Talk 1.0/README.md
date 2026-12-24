@@ -43,7 +43,7 @@ This project presents our group poster assignment for the Technology and Informa
 
 ### 3.1 Official Industry Talk Poster
 
-The following poster was provided for the Industry Talk 1 event. It introduces the webinar topic, distinguished speaker, and event information.
+The following poster was provided for the Industry Talk 1 event. It introduces the webinar topic, distinguished speaker and event information.
 
 ![Official Industry Talk Poster](Images/industry-talk-1.jpeg)
 
